@@ -1,0 +1,229 @@
+{
+  "generated_at_utc": "2026-12-07T10:11:25.317997+00:00",
+  "resolver_version": "2.0.0",
+  "total_records": 1169,
+  "v1_status_counts": {
+    "resolved": 24,
+    "not_in_pmc": 1145
+  },
+  "v2_status_counts": {
+    "resolved": 584,
+    "not_in_pmc": 583,
+    "embargoed": 2
+  },
+  "status_transitions": {
+    "resolved -> resolved": 12,
+    "not_in_pmc -> not_in_pmc": 571,
+    "not_in_pmc -> resolved": 572,
+    "not_in_pmc -> embargoed": 2,
+    "resolved -> not_in_pmc": 12
+  },
+  "v1_resolved_24_reconciliation": [
+    {
+      "pmid": "42964092",
+      "v1_pmcid": "PMC13768187",
+      "v2_pmcid": "PMC13719300",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "30990260",
+      "v1_pmcid": "PMC13749456",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "41860728",
+      "v1_pmcid": "PMC13781057",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "41207615",
+      "v1_pmcid": "PMC13065124",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "40470996",
+      "v1_pmcid": "PMC12620020",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "39691984",
+      "v1_pmcid": "PMC12123308",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "39136737",
+      "v1_pmcid": "PMC11792646",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "38558280",
+      "v1_pmcid": "PMC11266411",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "38019892",
+      "v1_pmcid": "PMC11001313",
+      "v2_pmcid": "PMC10686459",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "37314421",
+      "v1_pmcid": "PMC10564376",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "36506550",
+      "v1_pmcid": "PMC10227157",
+      "v2_pmcid": "PMC9731650",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "35855557",
+      "v1_pmcid": "PMC9772360",
+      "v2_pmcid": "PMC9346972",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "35053253",
+      "v1_pmcid": "PMC9395378",
+      "v2_pmcid": "PMC8773568",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "34536085",
+      "v1_pmcid": "PMC9151548",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "33666270",
+      "v1_pmcid": "PMC8740994",
+      "v2_pmcid": "PMC8059722",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "32994159",
+      "v1_pmcid": "PMC10522081",
+      "v2_pmcid": "PMC7536760",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "32132141",
+      "v1_pmcid": "PMC7133133",
+      "v2_pmcid": "PMC7133133",
+      "v2_status": "resolved",
+      "outcome": "exact_match"
+    },
+    {
+      "pmid": "31248950",
+      "v1_pmcid": "PMC10077840",
+      "v2_pmcid": "PMC6682830",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "30559106",
+      "v1_pmcid": "PMC6583576",
+      "v2_pmcid": "PMC6364523",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "29673103",
+      "v1_pmcid": "PMC6594440",
+      "v2_pmcid": "PMC6175067",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "28449402",
+      "v1_pmcid": "PMC6681174",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "27628105",
+      "v1_pmcid": "PMC5506099",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    },
+    {
+      "pmid": "26674759",
+      "v1_pmcid": "PMC7735387",
+      "v2_pmcid": "PMC4981731",
+      "v2_status": "resolved",
+      "outcome": "corrected_pmcid"
+    },
+    {
+      "pmid": "25660356",
+      "v1_pmcid": "PMC4392813",
+      "v2_pmcid": null,
+      "v2_status": "not_in_pmc",
+      "outcome": "reclassified_not_in_pmc"
+    }
+  ],
+  "embargoed_records": [
+    {
+      "pmid": "42566081",
+      "title": "Are SGLT2 inhibitors really associated with increased urinary tract infection risk? A trial-level meta-analysis across type 2 diabetes, heart failure, and chronic kidney disease.",
+      "pmcid_embargoed_id": "PMC13451175",
+      "pmcid_release_date": "2027-08-07",
+      "pmcid_live": false
+    },
+    {
+      "pmid": "42234437",
+      "title": "Finerenone Across Cardiovascular-Kidney-Metabolic Syndrome Stages: Post Hoc Analysis of the FIDELITY Randomized Clinical Trials.",
+      "pmcid_embargoed_id": "PMC13234752",
+      "pmcid_release_date": "2027-06-03",
+      "pmcid_live": false
+    }
+  ],
+  "doi_mismatch_records": [],
+  "ambiguous_records": [],
+  "validation_invariants": {
+    "passed": true,
+    "total_records": 1169,
+    "total_mapped_keys": 1169,
+    "status_counts": {
+      "resolved": 584,
+      "not_in_pmc": 583,
+      "embargoed": 2
+    },
+    "missing_pmids": [],
+    "extra_pmids": [],
+    "invalid_pmcid_formats": [],
+    "duplicate_pmcids": {},
+    "doi_mismatch_pmids": [],
+    "embargo_violations": [],
+    "oa_violations": [],
+    "unique_live_pmcids": 584
+  },
+  "field_isolation_passed": true,
+  "field_isolation_violations": []
+}

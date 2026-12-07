@@ -1,0 +1,68 @@
+{
+  "manifest_version": "2.0.0",
+  "checkpoint_stage": "part_a_git_checkpoint_pre_freeze",
+  "generated_at_utc": "2026-12-07T14:08:00+00:00",
+  "project": "Daleel: An Agentic RAG System for Evidence Appraisal and Synthesis in Type 2 Diabetes and Chronic Kidney Disease",
+  "source": {
+    "collection_manifest_v1": "reports/data_collection/collection_manifest.json",
+    "query_hash_sha256": "708f858273fea1414efa78250c09bbcfca35c12677156a3e98584073e4fac18f",
+    "pubmed_retrieval_method": "NCBI E-Utilities (esearch + efetch Medline)",
+    "pmcid_resolution_method": "NCBI E-Utilities (elink pubmed_pmc + IDConv cross-verification)",
+    "pmcid_resolver_version": "2.0.0",
+    "retraction_audit_method": "Live NLM PubMed XML (efetch xml) + Crossref REST API supplementary verification"
+  },
+  "corpus_counts": {
+    "total_records": 1169,
+    "unique_pmids": 1169,
+    "records_with_abstract": 1152
+  },
+  "screening_status_counts": {
+    "included": 1120,
+    "needs_manual_review": 39,
+    "excluded": 10
+  },
+  "pmcid_v2_status_counts": {
+    "resolved": 584,
+    "not_in_pmc": 583,
+    "embargoed": 2,
+    "resolution_error": 0,
+    "doi_mismatch": 0,
+    "ambiguous_mapping": 0
+  },
+  "retraction_audit_v1_summary": {
+    "confirmed_retracted_publications": 4,
+    "confirmed_retracted_currently_included": 3,
+    "confirmed_retracted_needs_manual_review": 1,
+    "confirmed_expressions_of_concern": 1,
+    "confirmed_errata_articles": 43,
+    "confirmed_errata_notices": 45,
+    "unresolved_editorial_review_cases": 3,
+    "report_path": "reports/data_collection/retraction_audit_v1.md",
+    "screening_changes_applied": false
+  },
+  "local_artifact_hashes_sha256": {
+    "data/raw/pubmed/pubmed_records.jsonl": {
+      "sha256": "93c8c6628f7976d0954c86588ce932e21b4552e649e4906787d10ed3c280c6bb",
+      "bytes": 4484757,
+      "committed_in_this_checkpoint": false,
+      "reason_omitted_from_commit": "Contains 1,152 publisher-copyrighted abstracts; excluded from checkpoint commit pending redistribution verification"
+    },
+    "data/raw/pubmed/pmcid_mapping.json": {
+      "sha256": "2426671f71c92c42a1cac4193777b2d0f49640694c71307cd28b7d445a602093",
+      "bytes": 437513,
+      "committed_in_this_checkpoint": false,
+      "reason_omitted_from_commit": "Active v2.0.0 corpus mapping artifact retained locally and summarized by counts/hashes in this manifest and pmcid_v2_staging_diff.json"
+    },
+    "reports/data_collection/pmcid_v2_staging_diff.json": {
+      "sha256": "514803cbe2d02ef9cd306a91b911d0a01dfb4904350cae3c6708f0691ab32484",
+      "bytes": 6077,
+      "committed_in_this_checkpoint": true
+    },
+    "reports/data_collection/retraction_audit_v1.md": {
+      "sha256": "53670427207a28c7fa54fb96618e357d188cfa9e93b519522fb575e9813d0215",
+      "bytes": 19172,
+      "committed_in_this_checkpoint": true
+    }
+  },
+  "licensing_notice": "PubMed metadata and abstracts are governed by NCBI/NLM disclaimers and individual publisher copyright terms (see .licenses/pubmed_database_LICENSE.txt). Availability via E-Utilities does not grant public redistribution rights."
+}
